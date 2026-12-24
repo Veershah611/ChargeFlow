@@ -66,7 +66,7 @@ The [design note](docs/design.md) describes the four bay states, an example hear
 | Deliverable | Contents | Status |
 | --- | --- | --- |
 | [Practical 1 (DOCX)](docs/labs/Lab_1_EV_Charging.docx) | Problem statement, scope, objectives, stakeholders and 14 requirements | Documented |
-| [Capability Maturity Model (DOCX)](docs/labs/CMM_EV_Charging.docx) | Process levels, review practices and the capacity experiment | Documented |
+| [Capability Maturity Model (DOCX)](docs/labs/CMM_EV_Charging.docx) | Levels 0–5 and what each means for ChargeFlow | Documented |
 | [Acceptance test plan](tests/acceptance.md) | One scenario per requirement | Proposed |
 | Practical 2 | Software Requirements Specification (SRS) | Next |
 

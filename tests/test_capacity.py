@@ -1,4 +1,4 @@
-"""Regression checks for the capacity example in the CMM report."""
+"""Regression checks for the ChargeFlow power allocation simulation."""
 
 import unittest
 
