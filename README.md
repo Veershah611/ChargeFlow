@@ -4,7 +4,7 @@
 
 Software Engineering Lab · 3CS511CC24 · Nirma University · Team of four
 
-[Practical 1](docs/labs/01-project-scope.md) · [CMM report](docs/labs/cmm-report.md) · [System design](docs/design.md) · [Acceptance tests](tests/acceptance.md)
+[Practical 1 (DOCX)](docs/labs/Lab_1_EV_Charging.docx) · [CMM report (DOCX)](docs/labs/CMM_EV_Charging.docx) · [System design](docs/design.md) · [Acceptance tests](tests/acceptance.md)
 
 A station has a free charging bay. Does it have enough power for the next car?
 
@@ -65,8 +65,8 @@ The [design note](docs/design.md) describes the four bay states, an example hear
 
 | Deliverable | Contents | Status |
 | --- | --- | --- |
-| [Practical 1](docs/labs/01-project-scope.md) | Problem statement, scope, objectives, stakeholders and 14 requirements | Documented |
-| [Capability Maturity Model](docs/labs/cmm-report.md) | Process levels, review practices and the capacity experiment | Documented |
+| [Practical 1 (DOCX)](docs/labs/Lab_1_EV_Charging.docx) | Problem statement, scope, objectives, stakeholders and 14 requirements | Documented |
+| [Capability Maturity Model (DOCX)](docs/labs/CMM_EV_Charging.docx) | Process levels, review practices and the capacity experiment | Documented |
 | [Acceptance test plan](tests/acceptance.md) | One scenario per requirement | Proposed |
 | Practical 2 | Software Requirements Specification (SRS) | Next |
 
@@ -76,7 +76,7 @@ Later labs cover project scheduling, UML diagrams, formal specification in Z, im
 
 | Path | Purpose |
 | --- | --- |
-| [docs/labs/](docs/labs/) | Lab reports readable directly on GitHub |
+| [docs/labs/](docs/labs/) | Downloadable Word reports for Practical 1 and the Capability Maturity Model |
 | [docs/design.md](docs/design.md) | Proposed station behaviour and data flow |
 | [simulation/](simulation/) | Reproducible power allocation experiment |
 | [tests/](tests/) | Automated model tests and planned application checks |

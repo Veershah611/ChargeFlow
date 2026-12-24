@@ -1,6 +1,6 @@
 # Acceptance test plan
 
-[Initial requirements](../docs/labs/01-project-scope.md#requirements) · [System design](../docs/design.md)
+[Initial requirements](../docs/labs/Lab_1_EV_Charging.docx) · [System design](../docs/design.md)
 
 These scenarios are proposed for the application. Only the separate [capacity model tests](test_capacity.py) are automated at this stage.
 

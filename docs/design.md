@@ -1,6 +1,6 @@
 # ChargeFlow system design
 
-[Project overview](../README.md) · [Requirements](labs/01-project-scope.md#requirements) · [Acceptance scenarios](../tests/acceptance.md)
+[Project overview](../README.md) · [Requirements](labs/Lab_1_EV_Charging.docx) · [Acceptance scenarios](../tests/acceptance.md)
 
 This proposal covers one simulated station. The browser displays availability and sends user actions to a central API. The API checks permissions, allocates power and persists reservations, readings, sessions and faults. The simulator supplies charger events over WebSockets.
 
